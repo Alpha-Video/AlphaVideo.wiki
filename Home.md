@@ -4,7 +4,7 @@
 
 ### Getting Started
 * [Install AlphaVideo](https://github.com/Alpha-Video/AlphaVideo/wiki/Get-Start)
-* [Simple Demos](https://github.com/Alpha-Video/AlphaVideo/wiki/alphavideo.model.alphaction)
+* [Simple Demos](https://github.com/Alpha-Video/AlphaVideo/wiki/Demos)
 
 ### Models
 * [TubeTK for MOT](https://github.com/Alpha-Video/AlphaVideo/wiki/alphavideo.model.tubeTK)
