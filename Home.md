@@ -3,7 +3,7 @@
 > #### Vision toolbox based on Pytorch for video-related tasks including action recognition, multi-object tracking, and robotic tasks.
 
 ### Getting Started
-* [Install AlphaVideo](https://github.com/Alpha-Video/AlphaVideo/wiki/alphavideo.model.)
+* [Install AlphaVideo](https://github.com/Alpha-Video/AlphaVideo/wiki/Get-Start)
 * [Simple Demos](https://github.com/Alpha-Video/AlphaVideo/wiki/alphavideo.model.alphaction)
 
 ### Models
